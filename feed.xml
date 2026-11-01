@@ -3,7 +3,7 @@
     <title>me</title>
     <link href="https://me.10rino.net/feed.xml" rel="self" />
     <link href="https://me.10rino.net" />
-    <updated>2026-07-05T17:09:38+09:00</updated>
+    <updated>2026-11-01T15:16:40+09:00</updated>
     <author>
         <name>mozu</name>
     </author>
@@ -195,7 +195,7 @@ Googleフォントをコードから追加しています。</p><h2 id="アッ�
         </content>
     </entry>
     <entry>
-        <title>memo</title>
+        <title>このサイトを建てたメモ</title>
         <author>
             <name>mozu</name>
         </author>
@@ -238,7 +238,7 @@ Hugoがこう……黒い画面で……文字がいっぱい……に抵抗感�
 選択できない日本語フォントは、カスタムHTML・CSS機能で直接追加しました。</p><p>サイトまるごとの設定でrobots.txtが、
 ページごとにnoindex,nofollow等も設定可能でした。</p><p>robots.txtで検索サイトへの表示を許可した場合でも、
  ChatGPTのボットだけ拒否する細かい設定も可能です。
-自分で書くこともできるみたいです。今回はざっくり指定しかしていません。</p><pre><code>User-agent: *
+自分で書くこともできるみたいです。今回はざっくり指定しかしていません。</p><pre><code class="language-txt">User-agent: *
 Disallow: /
 </code></pre>
 <p>手元でビルドしてFTPでアップロードする方法もあり、
@@ -255,7 +255,7 @@ WPと同じ感じ。結構ウェブサイトっぽくなるのではないでし
 ：シンプルでいい感じかなと選びました。公式チームが出している無料テーマ。</p><p>メインカラーは数色選べますが、自分で指定可能です。
 #9B8EC7を設定しました。</p><p>フォントはサイト設定から設定できるものの他、カスタムCSSからも設定しています。
 メイリオのウェイトがちょっと軽めなので見づらさを感じるかも…
-公式でフォント追加方法もあるので、やってみようと思います。</p><p>カスタムCSSの設定</p><pre><code>:root {
+公式でフォント追加方法もあるので、やってみようと思います。</p><p>カスタムCSSの設定</p><pre><code class="language-css">:root {
   --font-heading: &#39;Orbitron&#39;, &#39;メイリオ&#39;, Meiryo, sans-serif;
   --font-entry: &#39;メイリオ&#39;, Meiryo, sans-serif;
   --font-menu: var(--font-entry);
